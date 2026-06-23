@@ -7,9 +7,7 @@ https://colab.research.google.com/drive/1PyLCIKYX7X_ef30yJepgDOajhepb2360?authus
 ---
 
 <!-- BANNER IMAGE -->
-<!-- Add a full-width banner/hero screenshot of the VerbiQ homepage here -->
-<!-- Suggested size: 1280×640px -->
-<!-- ![VerbiQ Banner](./assets/banner.png) -->
+![Banner](./images_Verbiq/banner%20image.png)
 
 ---
 
@@ -68,8 +66,7 @@ A gamified, orbital learning path that structures the soft skills curriculum acr
 - **Debates** — persuasive communication and rebuttal practice
 
 <!-- MODULE ORBIT UI SCREENSHOT -->
-<!-- Screenshot of the orbital/circular module selection interface -->
-<!-- ![Module Orbit](./assets/module-orbit.png) -->
+![Orbit UI](./images_Verbiq/orbit%20ui.png)
 
 ---
 
@@ -77,8 +74,9 @@ A gamified, orbital learning path that structures the soft skills curriculum acr
 A focused, live recording environment for mastering specific prompts (e.g., "The Perfect Introduction"). The arena captures microphone audio in real-time, processes it through the dual AI engine, and streams feedback back to the UI.
 
 <!-- PRACTICE ARENA SCREENSHOT -->
-<!-- Screenshot of the active recording session screen -->
-<!-- ![Practice Arena](./assets/practice-arena.png) -->
+![Arena](./images_Verbiq/arena.png)
+
+![Debate](./images_Verbiq/debate.png)
 
 ---
 
@@ -89,8 +87,7 @@ A sophisticated conversational AI agent that acts as the interviewer. Powered by
 - Provides instant coaching suggestions in the Conversation Log
 
 <!-- VERBI Q BOT SIDEBAR SCREENSHOT -->
-<!-- Screenshot of the bot chat window and behavior control panel -->
-<!-- ![VerbiQ Bot](./assets/verbiق-bot.png) -->
+![VerbiQ Bot](./images_Verbiq/verbiq%20bot.png)
 
 ---
 
@@ -114,8 +111,7 @@ Translates raw AI output into user-friendly visual gauges and scores:
 - **Interview Health** — longitudinal trend line across multiple sessions
 
 <!-- DASHBOARD / LIVE METRICS SCREENSHOT -->
-<!-- Screenshot of the metrics dashboard with gauges and grades -->
-<!-- ![Live Metrics Dashboard](./assets/dashboard.png) -->
+![Results](./images_Verbiq/result.png)
 
 ---
 
@@ -156,8 +152,7 @@ VerbiQ operates on a **Hybrid Dual-Engine Architecture** — combining local inf
 ```
 
 <!-- ARCHITECTURE DIAGRAM IMAGE (optional — can replace the ASCII above) -->
-<!-- A cleaner system diagram drawn in draw.io or Figma -->
-<!-- ![Architecture Diagram](./assets/architecture.png) -->
+![Diagram](./images_Verbiq/diagram.png)
 
 ---
 
@@ -259,32 +254,17 @@ Where $w_1$ weights tonal stability and $w_2$ weights speech continuity.
 ### Step 1 — Select a Module
 Choose your training track from the orbital interface. Modules range from beginner ("The Perfect Introduction") to advanced ("Stress Round — Technical Interview").
 
-<!-- STEP 1 SCREENSHOT -->
-<!-- ![Module Selection](./assets/step1-module-select.png) -->
-
 ### Step 2 — Configure Behavior Control
 Set the interviewer's personality (Professional / Stressful / Casual / Friendly) and difficulty level from the VerbiQ Bot sidebar.
-
-<!-- STEP 2 SCREENSHOT -->
-<!-- ![Behavior Control](./assets/step2-behavior-control.png) -->
 
 ### Step 3 — Start the Session
 Click **Record** in the Practice Arena. Speak your answer. The system captures audio in real-time via the browser.
 
-<!-- STEP 3 SCREENSHOT — Recording active state -->
-<!-- ![Active Session](./assets/step3-recording.png) -->
-
 ### Step 4 — Receive Live Feedback
 The Conversation Log and Live Metrics panel update in real-time as the AI processes each response chunk.
 
-<!-- STEP 4 SCREENSHOT — Feedback visible on screen -->
-<!-- ![Live Feedback](./assets/step4-feedback.png) -->
-
 ### Step 5 — Review Your Interview Health
 After the session, the dashboard summarizes your performance with a grade, confidence trend, and coaching notes.
-
-<!-- STEP 5 SCREENSHOT — End-of-session summary dashboard -->
-<!-- ![Interview Health](./assets/step5-summary.png) -->
 
 ---
 
@@ -339,10 +319,6 @@ Enables ultra-low latency audio capture from the browser, critical for the "live
 | Latency | Days/weeks | None | Async | **Real-time (WebRTC)** |
 | Specialization | General speaking | Theory only | Language learning | **Professional interviews** |
 
-<!-- RESULTS TABLE / PERFORMANCE SCREENSHOT -->
-<!-- Screenshot of the metrics dashboard showing a completed session result -->
-<!-- ![Session Result](./assets/results-sample.png) -->
-
 ---
 
 ## Future Roadmap
@@ -384,12 +360,17 @@ VerbiQ is formally documented in a peer-reviewed publication:
 - Real-time integration of acoustic emotion detection with LLM-based semantic feedback establishes a novel coaching loop
 
 <!-- PAPER SCREENSHOT OR DOI BADGE -->
-<!-- A badge linking to the published paper or a screenshot of the abstract -->
-<!-- ![Published Paper](./assets/paper-badge.png) -->
+![Research Paper](./images_Verbiq/research%20paper.png)
 
 ---
 
 ## Setup & Installation
+
+### Download latest Release
+
+-> you can directly use the latest release software , verbiq final build 1.0.0 and run the google collab file : https://colab.research.google.com/drive/1PyLCIKYX7X_ef30yJepgDOajhepb2360?authuser=1#scrollTo=HnisTGHip9n7
+
+OR 
 
 ### Prerequisites
 - Python 3.10+
@@ -429,11 +410,7 @@ export GEMINI_API_KEY="your_key_here"
 
 ### 4. Run the backend
 
-```bash
-python backend/app.py
-```
-
-The Flask server starts at `http://localhost:5000`. If using pyngrok for remote access, a public URL will be printed to the console.
+run the google collab file : https://colab.research.google.com/drive/1PyLCIKYX7X_ef30yJepgDOajhepb2360?authuser=1#scrollTo=HnisTGHip9n7
 
 ### 5. Open the frontend
 
